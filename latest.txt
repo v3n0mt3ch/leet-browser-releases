@@ -1,5 +1,5 @@
-version=1.261215.1
-url=https://github.com/v3n0mt3ch/leet-browser-releases/releases/download/v1.261215.1/LeetBrowserSetup.exe
-size=135518692
-sha256=6f291b4a37f7f62a5f484b8110ba454f8ac62bb8b72d9c3e2bf2aec2c616eae1
-sig=ed17c069ce86c7a6aae5e8b87f136004b57e48c87cdc624c2be45a269cedbb7164f27e4476307efffa4f862d54dbd76cf5390015fca88316fa53f1c7282e3377
+version=1.261215.2
+url=https://github.com/v3n0mt3ch/leet-browser-releases/releases/download/v1.261215.2/LeetBrowserSetup.exe
+size=135553582
+sha256=933315e0844a5e8e1a80fe11f72641749eb9b4ed4d9180c8ac4f58172be4b79d
+sig=ea9de481ad1cf14566ec69976253ad3c15308ea839fcd18f81f88e1f117d65a40469fd2d82162f79e32f68685a6c65ce4b7aaecf801e7f17bf20d47b777bdf45
